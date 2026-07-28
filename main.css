@@ -11,6 +11,9 @@ h1:hover{
         content: 'ola';
     }
 }
+p{
+        text-align: center;
+}
 .ola{
     display: flex;
     color: black;
@@ -21,13 +24,17 @@ a{
     color: black;
 }
 
-@keyframes h1{
-    from 
-    100%{
-        opacity: 1;
-    }
-    to
-    0%{
-        opacity: 0;
-    }
+.nav{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+}
+
+section{
+    padding: 3em;
+}
+
+img{
+    border-radius: 5%;
+    border: 2px solid yellow;
 }
