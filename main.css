@@ -1,18 +1,48 @@
-h1{
-    color: rgb(255, 70, 101);
-    transition: all 1.5s;
+*{
+    margin: .2em;
+}
+
+.NameText{
+    color: rgb(0, 0, 0);
+    transition: all 1.5s ease-in;
     width: fit-content;
+    padding: 1em;
+    font-size: 4em;
+    font-weight: bold;
+        z-index: 10;
+
+
+
 }
-h1:hover{
+.NameText:hover{
     transition: transform 1.5s;
-    transform: translateX(100px);
-    color: aqua;
-    ::after{
-        content: 'ola';
-    }
+    transform: translateX(75%);
+    color: rgb(178, 42, 219);
+    text-shadow: 2px 5px 10px rgb(10, 10, 10, 0.5) ;
+    z-index: 10;
+
 }
+
+.NameText:hover ~ .ProfiePic {
+    transform: rotate(45deg);
+    border: blue 3px solid;
+    filter:brightness(0.5);
+    transition: all 1.5s ease-in;
+}
+
+.ProfiePic{
+
+    border-radius: 50%;
+    border: 3px solid purple;
+    align-self: center;
+    z-index: 2;
+    transition: transform 1.5s ease-in, border-color 1.5s ease-in;
+    width: 70%;
+}
+
 p{
         text-align: center;
+        font-size: large;
 }
 .ola{
     display: flex;
@@ -21,7 +51,7 @@ p{
 }
 a{
     padding: 1em;
-    color: black;
+    color: rgb(178, 42, 219);
 }
 
 .nav{
@@ -34,7 +64,21 @@ section{
     padding: 3em;
 }
 
-img{
-    border-radius: 5%;
-    border: 2px solid yellow;
+
+
+body{
+    background-color: rgb(217, 228, 240);
+}
+
+#Who{
+display: flex;
+align-items: center;
+}
+
+.textPrincipal{
+    margin: 2%;
+}
+
+li{
+    margin: 1em;
 }
