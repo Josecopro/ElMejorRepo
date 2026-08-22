@@ -1,0 +1,29 @@
+{
+  "name": "elmejorrepo",
+  "version": "1.0.0",
+  "description": "Teengo mucho sueño, no vuelvo a trasnochar tanto ",
+  "keywords": [
+    "sueño",
+    "typescript",
+    "hacker",
+    "javascript"
+  ],
+  "homepage": "https://github.com/Josecopro/ElMejorRepo#readme",
+  "bugs": {
+    "url": "https://github.com/Josecopro/ElMejorRepo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Josecopro/ElMejorRepo.git"
+  },
+  "license": "MIT",
+  "author": "Josecopro",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "typescript": "^7.0.2"
+  }
+}
