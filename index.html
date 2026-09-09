@@ -3,76 +3,91 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hoja de Vida</title>
-    <link rel="stylesheet" href="IA.css">
+    <title>Juan | Josecopro</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <div class="container">
-        <header class="cabecera">
-            <nav>
-                <ul class="menu">
-                    <li><a href="#perfil">Perfil</a></li>
-                    <li><a href="#educacion">Educación</a></li>
-                    <li><a href="#experiencia">Experiencia</a></li>
-                    <li><a href="#proyectos">Proyectos</a></li>
-                    <li><a href="#contacto">Contacto</a></li>
-                </ul>
-            </nav>
-        </header>
-
-        <main>
-            <section id="perfil" class="seccion perfil">
-                <div class="perfil-texto">
-                    <h1>Juan José Becerra</h1>
-                    <p>
-                        Soy estudiante de <strong>computación científica</strong> con interés en
-                        matemáticas, programación y desarrollo web. Me gusta aprender nuevas
-                        tecnologías y aplicar soluciones creativas en proyectos académicos y personales.
-                    </p>
+    <header class="header">
+        <div class="container">
+            <div class="profile">
+                <img src="https://avatars.githubusercontent.com/u/112285842?v=4" alt="Juan - Josecopro" class="avatar">
+                <div class="profile-info">
+                    <h1>Juan</h1>
+                    <p class="username">@Josecopro</p>
+                    <p class="location">📍 Colombia</p>
                 </div>
-                <img src="https://static.wikia.nocookie.net/gatopedia/images/2/2f/Bingus.png/revision/latest/thumbnail/width/360/height/360?cb=20230104171932&path-prefix=es" alt="Foto de perfil" class="foto">
+            </div>
+            <nav class="nav">
+                <a href="index.html" class="nav-link active">Inicio</a>
+                <a href="proyectos.html" class="nav-link">Proyectos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <div class="container">
+            <section class="about">
+                <h2>Sobre mí</h2>
+                <p>Desarrollador apasionado por la tecnología y el aprendizaje continuo. Me gusta explorar diferentes lenguajes y frameworks, desde desarrollo web hasta ciencia de datos y aplicaciones móviles.</p>
+                <p>Actualmente cuento con <strong>32 repositorios públicos</strong> en GitHub, trabajando con tecnologías como JavaScript, Python, Dart, TypeScript, C, Scala y más.</p>
             </section>
 
-            <section id="educacion" class="seccion">
-                <h2>Educación</h2>
-                <ul>
-                    <li>Estudiante de Computación Científica - 2024 - 2028</li>
-                    <li>Media Técnica en Desarrollo de Software - 2022 - 2023</li>
-                    <li>Monitor Académico en Estructuras de Datos Dinámicas y Análisis de Algoritmos - 2026</li>
-                </ul>
+            <section class="stats">
+                <div class="stat-card">
+                    <span class="stat-number">32</span>
+                    <span class="stat-label">Repositorios</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">8</span>
+                    <span class="stat-label">Seguidores</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">5</span>
+                    <span class="stat-label">Siguiendo</span>
+                </div>
+                <div class="stat-card">
+                    <span class="stat-number">2022</span>
+                    <span class="stat-label">En GitHub desde</span>
+                </div>
             </section>
 
-            <section id="experiencia" class="seccion">
-                <h2>Experiencia</h2>
-                <ul>
-                    <li>Desarrollo de proyectos personales con Python, Dart, C++ y JavaScript.</li>
-                    <li>Apoyo académico en temas de algoritmos y estructuras de datos.</li>
-                    <li>Participación en proyectos de programación y simulación computacional.</li>
-                </ul>
+            <section class="tech-stack">
+                <h2>Tecnologías</h2>
+                <div class="tech-tags">
+                    <span class="tech-tag">JavaScript</span>
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">TypeScript</span>
+                    <span class="tech-tag">Dart</span>
+                    <span class="tech-tag">HTML/CSS</span>
+                    <span class="tech-tag">C</span>
+                    <span class="tech-tag">Scala</span>
+                    <span class="tech-tag">Jupyter</span>
+                    <span class="tech-tag">Flutter</span>
+                    <span class="tech-tag">React</span>
+                    <span class="tech-tag">Vite</span>
+                </div>
             </section>
 
-            <section id="proyectos" class="seccion">
-                <h2>Proyectos</h2>
-                <ul>
-                    <li>ReshapeHaceb - Python y NestJS - <a href="https://github.com/Josecopro/ReshapeHaceb" target="_blank" rel="noopener noreferrer">Ver proyecto</a></li>
-                    <li>Tinder clone - Dart - <a href="https://github.com/Josecopro/JuegoTinder" target="_blank" rel="noopener noreferrer">Ver proyecto</a></li>
-                    <li>Vence Johnathan3000 - C++ - <a href="https://github.com/Josecopro/VenceJohnathan3000" target="_blank" rel="noopener noreferrer">Ver proyecto</a></li>
-                    <li>Simulación N cuerpos - C++ - <a href="https://github.com/Josecopro/n_bodies" target="_blank" rel="noopener noreferrer">Ver proyecto</a></li>
-                </ul>
+            <section class="links">
+                <h2>Enlaces</h2>
+                <div class="link-cards">
+                    <a href="https://github.com/Josecopro" target="_blank" class="link-card">
+                        <span class="link-icon">🐙</span>
+                        <span>GitHub Profile</span>
+                    </a>
+                    <a href="proyectos.html" class="link-card">
+                        <span class="link-icon">📁</span>
+                        <span>Ver Proyectos</span>
+                    </a>
+                </div>
             </section>
+        </div>
+    </main>
 
-            <section id="contacto" class="seccion">
-                <h2>Contacto</h2>
-                <ul>
-                    <li>Correo: Jbecerra716@soyudemedellin.edu.co</li>
-                    <li>Teléfono: 3011236745</li>
-                    <li>GitHub: <a href="https://github.com/josecopro" target="_blank" rel="noopener noreferrer">github.com/josecopro</a></li>
-                </ul>
-            </section>
-        </main>
-            <h4>La hoja de vida bonita</h4>
-    <a href="cv.html">Click Aqui</a>
-    </div>
-
+    <footer class="footer">
+        <div class="container">
+            <p>Hecho con 💚 por Juan | <a href="https://github.com/Josecopro" target="_blank">@Josecopro</a></p>
+        </div>
+    </footer>
 </body>
 </html>
