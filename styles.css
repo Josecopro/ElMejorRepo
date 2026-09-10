@@ -206,6 +206,104 @@ body {
     border: 1px solid var(--mint);
 }
 
+/* Language Showcase */
+.lang-showcase {
+    background: var(--white);
+    padding: 32px;
+    border-radius: 16px;
+    margin-bottom: 32px;
+    border: 1px solid var(--border);
+}
+
+.lang-showcase h2 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.showcase-display {
+    background: var(--mint-pale);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 24px;
+    min-height: 100px;
+    font-family: 'SF Mono', 'Fira Code', monospace;
+    font-size: 1.1rem;
+    color: var(--text-dark);
+    white-space: pre-wrap;
+    word-break: break-word;
+    transition: opacity 0.2s ease;
+    margin-bottom: 20px;
+}
+
+.showcase-display.fade-out { opacity: 0.3; }
+.showcase-display.fade-in { opacity: 1; }
+
+.showcase-controls {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+.lang-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    justify-content: center;
+}
+
+.lang-btn {
+    padding: 8px 16px;
+    border: 1px solid var(--border);
+    background: var(--white);
+    color: var(--text-medium);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.lang-btn:hover {
+    border-color: var(--mint);
+    color: var(--mint-dark);
+    background: var(--mint-bg);
+}
+
+.lang-btn.active {
+    background: var(--mint);
+    color: var(--white);
+    border-color: var(--mint);
+}
+
+.cycle-btn {
+    padding: 10px 24px;
+    background: var(--mint);
+    color: var(--white);
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.cycle-btn:hover {
+    background: var(--mint-dark);
+    transform: translateY(-1px);
+}
+
+.cycle-btn.running {
+    background: var(--text-medium);
+}
+
+.cycle-btn.running:hover {
+    background: var(--text-dark);
+}
+
 /* Links */
 .links {
     background: var(--white);

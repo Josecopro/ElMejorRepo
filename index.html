@@ -68,6 +68,17 @@
                 </div>
             </section>
 
+            <section class="lang-showcase">
+                <h2>Hello World en mis lenguajes</h2>
+                <div class="showcase-display" id="hello-world"></div>
+                <div class="showcase-controls">
+                    <div class="lang-buttons" id="lang-buttons"></div>
+                    <button id="auto-cycle-btn" class="cycle-btn">
+                        <span class="cycle-icon">▶</span> Auto
+                    </button>
+                </div>
+            </section>
+
             <section class="links">
                 <h2>Enlaces</h2>
                 <div class="link-cards">
@@ -94,5 +105,83 @@
             <p class="footer-copyright">Hecho con 💚 por Juan | <a href="https://github.com/Josecopro" target="_blank">@Josecopro</a></p>
         </div>
     </footer>
+
+    <script>
+        const languages = [
+            { name: 'JavaScript', code: 'console.log("Hello World");' },
+            { name: 'Python', code: 'print("Hello World")' },
+            { name: 'TypeScript', code: 'console.log("Hello World");' },
+            { name: 'Dart', code: 'void main() => print("Hello World");' },
+            { name: 'C', code: '#include <stdio.h>\nint main() { printf("Hello World"); }' },
+            { name: 'Scala', code: 'object Main extends App { println("Hello World") }' },
+            { name: 'HTML', code: '<h1>Hello World</h1>' },
+            { name: 'CSS', code: '/* Hello World */\nbody::after { content: "Hello World"; }' },
+            { name: 'React', code: 'function App() {\n  return <h1>Hello World</h1>;\n}' },
+            { name: 'Flutter', code: 'void main() => runApp(\n  MaterialApp(home: Text("Hello World"))\n);' }
+        ];
+
+        const display = document.getElementById('hello-world');
+        const buttonsContainer = document.getElementById('lang-buttons');
+        const cycleBtn = document.getElementById('auto-cycle-btn');
+        const cycleIcon = cycleBtn.querySelector('.cycle-icon');
+
+        let currentIndex = 0;
+        let cycleInterval = null;
+        let isCycling = false;
+
+        function renderButtons() {
+            languages.forEach((lang, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'lang-btn';
+                btn.textContent = lang.name;
+                btn.dataset.index = index;
+                btn.addEventListener('click', () => showLanguage(index));
+                buttonsContainer.appendChild(btn);
+            });
+        }
+
+        function showLanguage(index) {
+            currentIndex = index;
+            display.classList.add('fade-out');
+            setTimeout(() => {
+                display.textContent = languages[index].code;
+                display.classList.remove('fade-out');
+                display.classList.add('fade-in');
+                setTimeout(() => display.classList.remove('fade-in'), 200);
+            }, 150);
+
+            document.querySelectorAll('.lang-btn').forEach((btn, i) => {
+                btn.classList.toggle('active', i === index);
+            });
+        }
+
+        function startAutoCycle() {
+            isCycling = true;
+            cycleBtn.classList.add('running');
+            cycleIcon.textContent = '⏸';
+            cycleBtn.innerHTML = '<span class="cycle-icon">⏸</span> Auto';
+
+            cycleInterval = setInterval(() => {
+                currentIndex = (currentIndex + 1) % languages.length;
+                showLanguage(currentIndex);
+            }, 2000);
+        }
+
+        function stopAutoCycle() {
+            isCycling = false;
+            cycleBtn.classList.remove('running');
+            cycleIcon.textContent = '▶';
+            cycleBtn.innerHTML = '<span class="cycle-icon">▶</span> Auto';
+            clearInterval(cycleInterval);
+        }
+
+        cycleBtn.addEventListener('click', () => {
+            if (isCycling) stopAutoCycle();
+            else startAutoCycle();
+        });
+
+        renderButtons();
+        showLanguage(0);
+    </script>
 </body>
 </html>
